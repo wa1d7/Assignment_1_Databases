@@ -1,0 +1,501 @@
+airport_id,iata_code,name,city,country,timezone,latitude,longitude
+1,INF,Danbury Metropolitan Airport,Danbury,United States,America/New_York,41.3089,-73.3637
+2,JSI,Dayton Regional Airport,Dayton,United States,America/New_York,39.8285,-84.2024
+3,LWJ,Palo Alto Municipal Airport,Palo Alto,United States,America/Los_Angeles,37.1894,-121.7053
+4,LER,Cincinnati Municipal Airport,Cincinnati,United States,America/New_York,39.1668,-84.5382
+5,PPX,Brooklyn Municipal Airport,Brooklyn,United States,America/New_York,40.6451,-73.945
+6,LGO,Cape Coral Municipal Airport,Cape Coral,United States,America/New_York,26.6599,-81.8934
+7,QXU,Albany Metropolitan Airport,Albany,United States,America/New_York,42.6149,-73.9708
+8,RAF,San Jose Metropolitan Airport,San Jose,United States,America/Los_Angeles,37.31,-121.9011
+9,XTR,Orlando Municipal Airport,Orlando,United States,America/New_York,28.5559,-81.3535
+10,JAC,Johnstown Regional Airport,Johnstown,United States,America/New_York,40.3522,-78.9383
+11,OCV,Santa Rosa Metropolitan Airport,Santa Rosa,United States,America/Los_Angeles,38.4386,-122.6727
+12,YUA,New Hyde Park Regional Airport,New Hyde Park,United States,America/New_York,40.7548,-73.6018
+13,NJU,Jacksonville Municipal Airport,Jacksonville,United States,America/New_York,30.2407,-81.893
+14,HUT,Portland Metropolitan Airport,Portland,United States,America/Los_Angeles,45.5653,-122.6448
+15,EYA,Austin Metropolitan Airport,Austin,United States,America/Chicago,30.2166,-97.8508
+16,VRR,Staten Island Regional Airport,Staten Island,United States,America/New_York,40.5973,-74.0768
+17,VXI,Harrisburg International Airport,Harrisburg,United States,America/New_York,40.2944,-76.8938
+18,SMG,Corona Municipal Airport,Corona,United States,America/Los_Angeles,33.7541,-117.474
+19,CYH,Jackson Regional Airport,Jackson,United States,America/Chicago,35.6124,-88.8412
+20,SDU,Washington Regional Airport,Washington,United States,America/New_York,38.8933,-77.0146
+21,TWM,Bethesda International Airport,Bethesda,United States,America/New_York,38.9585,-77.1153
+22,RCO,Cincinnati Regional Airport,Cincinnati,United States,America/New_York,39.2692,-84.3307
+23,ZFT,Myrtle Beach International Airport,Myrtle Beach,United States,America/New_York,33.7377,-78.9787
+24,GOL,New York City Municipal Airport,New York City,United States,America/New_York,40.7808,-73.9772
+25,MFX,Lake Charles Regional Airport,Lake Charles,United States,America/Chicago,30.2642,-93.3265
+26,BTD,Waltham Metropolitan Airport,Waltham,United States,America/New_York,42.3654,-71.2316
+27,BVR,Tuscaloosa International Airport,Tuscaloosa,United States,America/Chicago,33.3072,-87.5859
+28,RJW,New York City International Airport,New York City,United States,America/New_York,40.7105,-74.0163
+29,YVO,Houston International Airport,Houston,United States,America/Chicago,29.7853,-95.1852
+30,MDJ,Anchorage Municipal Airport,Anchorage,United States,America/Anchorage,61.204,-149.8084
+31,DEI,Lubbock Municipal Airport,Lubbock,United States,America/Chicago,33.571,-101.8507
+32,ZAL,Charlotte Metropolitan Airport,Charlotte,United States,America/New_York,35.0656,-80.8511
+33,OWQ,Tallahassee Regional Airport,Tallahassee,United States,America/New_York,30.5422,-84.1413
+34,ENS,El Paso International Airport,El Paso,United States,America/Denver,31.6948,-106.3
+35,FGJ,Jamaica Regional Airport,Jamaica,United States,America/New_York,40.6869,-73.8501
+36,KQO,Minneapolis Metropolitan Airport,Minneapolis,United States,America/Chicago,45.0159,-93.4719
+37,BNX,Naperville International Airport,Naperville,United States,America/Chicago,41.8397,-88.0887
+38,QZG,Seattle International Airport,Seattle,United States,America/Los_Angeles,47.4441,-122.3249
+39,IHG,Hartford Municipal Airport,Hartford,United States,America/New_York,41.786,-72.6758
+40,SEJ,Lexington Municipal Airport,Lexington,United States,America/New_York,38.0283,-84.4715
+41,FDN,Richmond Regional Airport,Richmond,United States,America/New_York,37.5242,-77.4932
+42,BFG,Arlington International Airport,Arlington,United States,America/New_York,38.8808,-77.113
+43,QDH,Harrisburg Regional Airport,Harrisburg,United States,America/New_York,40.2785,-76.8752
+44,EHQ,Melbourne Regional Airport,Melbourne,United States,America/New_York,27.9246,-80.5235
+45,RHP,Fort Worth Regional Airport,Fort Worth,United States,America/Chicago,32.7714,-97.2915
+46,YGF,Escondido Metropolitan Airport,Escondido,United States,America/Los_Angeles,33.0169,-116.846
+47,CNI,Memphis International Airport,Memphis,United States,America/Chicago,35.2017,-89.9715
+48,QKG,Oklahoma City Metropolitan Airport,Oklahoma City,United States,America/Chicago,35.5514,-97.4075
+49,LVD,Fort Lauderdale Metropolitan Airport,Fort Lauderdale,United States,America/New_York,26.1654,-80.2959
+50,VJV,Louisville Regional Airport,Louisville,United States,America/Kentucky/Louisville,38.189,-85.6768
+51,CBY,Sacramento Regional Airport,Sacramento,United States,America/Los_Angeles,38.3774,-121.4444
+52,CZQ,Washington Municipal Airport,Washington,United States,America/New_York,38.8933,-77.0146
+53,AES,Lansing Municipal Airport,Lansing,United States,America/Detroit,42.7325,-84.5587
+54,OYY,Dallas Municipal Airport,Dallas,United States,America/Chicago,32.7673,-96.7776
+55,GGF,Oklahoma City Regional Airport,Oklahoma City,United States,America/Chicago,35.5514,-97.4075
+56,BOK,Odessa Municipal Airport,Odessa,United States,America/Chicago,31.8767,-102.4375
+57,UTL,Orlando Regional Airport,Orlando,United States,America/New_York,28.4429,-81.4026
+58,ZAD,Charleston Metropolitan Airport,Charleston,United States,America/New_York,32.8488,-79.8577
+59,OTI,Salt Lake City Regional Airport,Salt Lake City,United States,America/Denver,40.6681,-111.9083
+60,YCJ,New York City Metropolitan Airport,New York City,United States,America/New_York,40.8662,-73.9221
+61,GMK,Lees Summit Municipal Airport,Lees Summit,United States,America/Chicago,38.8518,-94.3944
+62,QFF,Midland International Airport,Midland,United States,America/Detroit,43.6375,-84.2568
+63,MIZ,Miami Metropolitan Airport,Miami,United States,America/New_York,25.5593,-80.3483
+64,YIG,North Hollywood International Airport,North Hollywood,United States,America/Los_Angeles,33.7866,-118.2987
+65,TWA,Boston Municipal Airport,Boston,United States,America/New_York,42.3611,-71.0682
+66,CBN,Morgantown Regional Airport,Morgantown,United States,America/New_York,39.6505,-79.944
+67,IZD,Bronx Metropolitan Airport,Bronx,United States,America/New_York,40.8702,-73.8495
+68,DRW,Greensboro Municipal Airport,Greensboro,United States,America/New_York,36.0777,-79.9086
+69,DSD,Young America Regional Airport,Young America,United States,America/Chicago,45.0159,-93.4719
+70,PTM,Spokane International Airport,Spokane,United States,America/Los_Angeles,47.6536,-117.4317
+71,IRP,Moreno Valley International Airport,Moreno Valley,United States,America/Los_Angeles,33.9377,-117.1851
+72,RFY,San Mateo Regional Airport,San Mateo,United States,America/Los_Angeles,37.3811,-122.3348
+73,CAS,Gaithersburg International Airport,Gaithersburg,United States,America/New_York,39.0883,-77.1568
+74,OCN,El Paso Regional Airport,El Paso,United States,America/Denver,31.6948,-106.3
+75,HTI,Phoenix Metropolitan Airport,Phoenix,United States,America/Phoenix,33.7352,-112.1294
+76,LHE,Brooklyn Municipal Airport,Brooklyn,United States,America/New_York,40.6628,-73.9546
+77,HMG,Macon Metropolitan Airport,Macon,United States,America/New_York,32.8067,-83.6913
+78,FUX,Conroe Municipal Airport,Conroe,United States,America/Chicago,30.2906,-95.3832
+79,OXB,San Diego Regional Airport,San Diego,United States,America/Los_Angeles,33.0169,-116.846
+80,DAL,Charlotte Municipal Airport,Charlotte,United States,America/New_York,35.26,-80.8042
+81,KGF,Peoria Metropolitan Airport,Peoria,United States,America/Chicago,40.7857,-89.6177
+82,YWU,Charleston Municipal Airport,Charleston,United States,America/New_York,32.8715,-79.9947
+83,KSL,Miami International Airport,Miami,United States,America/New_York,25.8655,-80.1936
+84,LMV,New Haven Municipal Airport,New Haven,United States,America/New_York,41.3057,-72.7799
+85,EYN,Colorado Springs International Airport,Colorado Springs,United States,America/Denver,38.8558,-104.7134
+86,AKG,Cumming International Airport,Cumming,United States,America/New_York,34.2216,-84.1537
+87,XGD,New York City International Airport,New York City,United States,America/New_York,40.7808,-73.9772
+88,IOQ,Bowie International Airport,Bowie,United States,America/New_York,38.8336,-76.8777
+89,BTE,Detroit Metropolitan Airport,Detroit,United States,America/Detroit,42.3749,-83.1087
+90,ATR,San Francisco Regional Airport,San Francisco,United States,America/Los_Angeles,37.7211,-122.4754
+91,FNQ,Largo Regional Airport,Largo,United States,America/New_York,27.8546,-82.7545
+92,GOA,Tulsa Metropolitan Airport,Tulsa,United States,America/Chicago,36.2383,-95.9931
+93,QNK,Silver Spring Regional Airport,Silver Spring,United States,America/New_York,38.9982,-77.0338
+94,DXX,Saint Louis International Airport,Saint Louis,United States,America/Chicago,38.6531,-90.2435
+95,IJI,Philadelphia Municipal Airport,Philadelphia,United States,America/New_York,39.9845,-75.2282
+96,IIN,Modesto Municipal Airport,Modesto,United States,America/Los_Angeles,37.6566,-121.0191
+97,BAF,Boston International Airport,Boston,United States,America/New_York,42.3389,-70.9196
+98,LEW,Huntington Beach International Airport,Huntington Beach,United States,America/Los_Angeles,33.6773,-118.0051
+99,EJL,Arlington Regional Airport,Arlington,United States,America/Chicago,32.7714,-97.2915
+100,SWI,Fort Wayne International Airport,Fort Wayne,United States,America/Indiana/Indianapolis,41.1465,-85.1232
+101,HRC,Washington International Airport,Washington,United States,America/New_York,38.8933,-77.0146
+102,BPN,Dallas Regional Airport,Dallas,United States,America/Chicago,32.7699,-96.743
+103,QJK,Corpus Christi Metropolitan Airport,Corpus Christi,United States,America/Chicago,27.777,-97.4632
+104,BQZ,Naples Regional Airport,Naples,United States,America/New_York,26.134,-81.7953
+105,MFI,Baton Rouge Metropolitan Airport,Baton Rouge,United States,America/Chicago,30.5159,-91.0804
+106,RYT,Louisville Regional Airport,Louisville,United States,America/Kentucky/Louisville,38.189,-85.6768
+107,VSI,Cleveland Metropolitan Airport,Cleveland,United States,America/New_York,41.4509,-81.619
+108,ZHF,Raleigh International Airport,Raleigh,United States,America/New_York,35.7977,-78.6253
+109,UGC,Fort Wayne Regional Airport,Fort Wayne,United States,America/Indiana/Indianapolis,41.0938,-85.0707
+110,AVE,Pittsburgh Regional Airport,Pittsburgh,United States,America/New_York,40.4344,-80.0248
+111,WVS,Indianapolis Municipal Airport,Indianapolis,United States,America/Indiana/Indianapolis,39.849,-86.272
+112,JMA,San Francisco Regional Airport,San Francisco,United States,America/Los_Angeles,37.7441,-122.4863
+113,IVL,Baltimore Municipal Airport,Baltimore,United States,America/New_York,39.2933,-76.6238
+114,FUV,New Orleans Regional Airport,New Orleans,United States,America/Chicago,30.033,-89.8826
+115,SRK,Peoria International Airport,Peoria,United States,America/Chicago,40.7442,-89.7184
+116,YFX,Salem Regional Airport,Salem,United States,America/Los_Angeles,44.8685,-123.0438
+117,VCU,Worcester Municipal Airport,Worcester,United States,America/New_York,42.2492,-71.8108
+118,TYF,Portland International Airport,Portland,United States,America/Los_Angeles,45.5806,-122.3748
+119,UZY,Round Rock Municipal Airport,Round Rock,United States,America/Chicago,30.6568,-97.6026
+120,XHI,Trenton Metropolitan Airport,Trenton,United States,America/New_York,40.2805,-74.712
+121,ESB,Fort Wayne Regional Airport,Fort Wayne,United States,America/Indiana/Indianapolis,41.0938,-85.0707
+122,VVX,Sacramento Metropolitan Airport,Sacramento,United States,America/Los_Angeles,38.3774,-121.4444
+123,EDU,Schenectady Metropolitan Airport,Schenectady,United States,America/New_York,42.8333,-74.058
+124,BSY,Baton Rouge Metropolitan Airport,Baton Rouge,United States,America/Chicago,30.3795,-91.1671
+125,CXS,Peoria Municipal Airport,Peoria,United States,America/Chicago,40.7442,-89.7184
+126,UUL,Montgomery International Airport,Montgomery,United States,America/Chicago,32.373,-86.3081
+127,XXL,Memphis Regional Airport,Memphis,United States,America/Chicago,35.2017,-89.9715
+128,QBU,Salt Lake City International Airport,Salt Lake City,United States,America/Denver,40.6681,-111.9083
+129,MDK,Huntington Regional Airport,Huntington,United States,America/New_York,38.1321,-82.4183
+130,YJD,Davenport Regional Airport,Davenport,United States,America/Chicago,41.5386,-90.6115
+131,WGT,San Jose Municipal Airport,San Jose,United States,America/Los_Angeles,37.3378,-121.8908
+132,HPM,New Orleans Municipal Airport,New Orleans,United States,America/Chicago,30.033,-89.8826
+133,FMS,Richmond International Airport,Richmond,United States,America/New_York,37.5242,-77.4932
+134,MVS,Evansville International Airport,Evansville,United States,America/Chicago,37.9971,-87.575
+135,OGF,Fresno Metropolitan Airport,Fresno,United States,America/Los_Angeles,36.7464,-119.6397
+136,MNR,Trenton Municipal Airport,Trenton,United States,America/New_York,40.2204,-74.7622
+137,OMA,Camden International Airport,Camden,United States,America/New_York,39.9186,-75.1078
+138,IKE,Chicago International Airport,Chicago,United States,America/Chicago,41.993,-87.7596
+139,CNM,Saint Paul Municipal Airport,Saint Paul,United States,America/Chicago,44.968,-93.1981
+140,SWO,Orlando Regional Airport,Orlando,United States,America/New_York,28.4522,-81.4678
+141,NEH,Tucson Regional Airport,Tucson,United States,America/Phoenix,32.215,-110.7758
+142,GUH,Charlotte Regional Airport,Charlotte,United States,America/New_York,35.26,-80.8042
+143,WMI,Austin Metropolitan Airport,Austin,United States,America/Chicago,30.4036,-97.7526
+144,PHZ,Houston Regional Airport,Houston,United States,America/Chicago,29.834,-95.4342
+145,FFU,Beaverton Regional Airport,Beaverton,United States,America/Los_Angeles,45.5486,-123.1147
+146,AGD,Colorado Springs Metropolitan Airport,Colorado Springs,United States,America/Denver,38.8247,-104.562
+147,JOS,Port Saint Lucie Metropolitan Airport,Port Saint Lucie,United States,America/New_York,27.3822,-80.409
+148,XYT,Pittsburgh International Airport,Pittsburgh,United States,America/New_York,40.4344,-80.0248
+149,VJR,Nashville International Airport,Nashville,United States,America/Chicago,36.0986,-86.8219
+150,KFI,Houston Municipal Airport,Houston,United States,America/Chicago,29.834,-95.4342
+151,BBC,Elmira Municipal Airport,Elmira,United States,America/New_York,42.0869,-76.8397
+152,ACQ,Cleveland Regional Airport,Cleveland,United States,America/New_York,41.6857,-81.6728
+153,RQL,Columbus Regional Airport,Columbus,United States,America/New_York,40.081,-82.9383
+154,HKI,Springfield International Airport,Springfield,United States,America/Chicago,39.7655,-89.7293
+155,VEL,El Paso Regional Airport,El Paso,United States,America/Denver,31.6948,-106.3
+156,XRF,Denver Regional Airport,Denver,United States,America/Denver,39.9274,-104.9548
+157,IQF,New York City Metropolitan Airport,New York City,United States,America/New_York,40.7262,-73.9796
+158,NEQ,San Jose Municipal Airport,San Jose,United States,America/Los_Angeles,37.3729,-121.856
+159,PRV,Oklahoma City Metropolitan Airport,Oklahoma City,United States,America/Chicago,35.4242,-97.6547
+160,AGP,Minneapolis International Airport,Minneapolis,United States,America/Chicago,45.0058,-93.4193
+161,KRZ,Silver Spring Regional Airport,Silver Spring,United States,America/New_York,39.144,-77.2076
+162,ILW,Mesa Regional Airport,Mesa,United States,America/Phoenix,33.3887,-111.8428
+163,KYG,Albany Municipal Airport,Albany,United States,America/New_York,42.6853,-73.8253
+164,RJI,Houston Metropolitan Airport,Houston,United States,America/Chicago,29.6223,-95.26
+165,JAX,El Paso Metropolitan Airport,El Paso,United States,America/Denver,31.6948,-106.3
+166,DEX,Atlanta Regional Airport,Atlanta,United States,America/New_York,33.786,-84.3514
+167,YIQ,Toledo International Airport,Toledo,United States,America/New_York,41.6525,-83.5085
+168,JTC,Cincinnati Regional Airport,Cincinnati,United States,America/New_York,39.1092,-84.6108
+169,CBV,Sacramento Metropolitan Airport,Sacramento,United States,America/Los_Angeles,38.3774,-121.4444
+170,JEV,Dallas Regional Airport,Dallas,United States,America/Chicago,32.7673,-96.7776
+171,UUQ,Louisville International Airport,Louisville,United States,America/Kentucky/Louisville,38.189,-85.6768
+172,ICZ,Minneapolis Regional Airport,Minneapolis,United States,America/Chicago,45.0242,-93.302
+173,OCO,Pasadena Metropolitan Airport,Pasadena,United States,America/Los_Angeles,33.7866,-118.2987
+174,PGS,Stamford Regional Airport,Stamford,United States,America/New_York,41.0516,-73.5143
+175,PEO,Lancaster Metropolitan Airport,Lancaster,United States,America/Los_Angeles,33.7866,-118.2987
+176,QTT,Albuquerque Regional Airport,Albuquerque,United States,America/Denver,35.1104,-106.5781
+177,LNJ,Erie International Airport,Erie,United States,America/New_York,42.1827,-80.0649
+178,CIJ,Colorado Springs Regional Airport,Colorado Springs,United States,America/Denver,38.8289,-104.5269
+179,IZT,Pocatello Regional Airport,Pocatello,United States,America/Boise,42.6395,-112.3138
+180,ZJX,Waterbury International Airport,Waterbury,United States,America/New_York,41.5503,-72.9963
+181,CHM,Springfield International Airport,Springfield,United States,America/Chicago,39.7495,-89.606
+182,VIO,Wilmington Metropolitan Airport,Wilmington,United States,America/New_York,39.8188,-75.5064
+183,ZYC,Spring Metropolitan Airport,Spring,United States,America/Chicago,30.1288,-95.4239
+184,PKI,Reno Regional Airport,Reno,United States,America/Los_Angeles,39.4814,-119.8591
+185,OUG,Washington International Airport,Washington,United States,America/New_York,38.9164,-76.9948
+186,JJN,Tulsa International Airport,Tulsa,United States,America/Chicago,36.1398,-96.0297
+187,WUS,Denver Regional Airport,Denver,United States,America/Denver,39.7388,-104.4083
+188,OQF,Lima Metropolitan Airport,Lima,United States,America/New_York,40.7955,-84.1383
+189,VTS,Montgomery International Airport,Montgomery,United States,America/Chicago,32.404,-86.2539
+190,XCK,Raleigh Metropolitan Airport,Raleigh,United States,America/New_York,35.7977,-78.6253
+191,IGW,Omaha International Airport,Omaha,United States,America/Chicago,41.2335,-96.1188
+192,OQW,New Haven Regional Airport,New Haven,United States,America/New_York,41.3657,-72.9275
+193,UMS,Fresno Regional Airport,Fresno,United States,America/Los_Angeles,36.7464,-119.6397
+194,APV,Saint Paul Regional Airport,Saint Paul,United States,America/Chicago,45.0059,-93.1059
+195,JOP,Atlanta International Airport,Atlanta,United States,America/New_York,33.9982,-84.3411
+196,BSN,Houston Municipal Airport,Houston,United States,America/Chicago,29.6297,-95.4382
+197,DGA,Brooklyn Regional Airport,Brooklyn,United States,America/New_York,40.6451,-73.945
+198,KOC,Brea International Airport,Brea,United States,America/Los_Angeles,33.9187,-117.8892
+199,NGB,Colorado Springs Regional Airport,Colorado Springs,United States,America/Denver,38.8247,-104.562
+200,YLO,Los Angeles International Airport,Los Angeles,United States,America/Los_Angeles,33.7866,-118.2987
+201,KGY,Southfield Municipal Airport,Southfield,United States,America/Detroit,42.4981,-83.2058
+202,JNF,Houston Metropolitan Airport,Houston,United States,America/Chicago,29.834,-95.4342
+203,BBV,Fresno Municipal Airport,Fresno,United States,America/Los_Angeles,36.7464,-119.6397
+204,NKS,Salinas International Airport,Salinas,United States,America/Los_Angeles,36.7563,-121.6703
+205,MFH,Denver Regional Airport,Denver,United States,America/Denver,39.6472,-105.0795
+206,FVG,Arlington Municipal Airport,Arlington,United States,America/Chicago,32.6889,-97.1905
+207,YAT,Lawrenceville Metropolitan Airport,Lawrenceville,United States,America/New_York,33.9367,-83.9573
+208,ZTR,Reno Regional Airport,Reno,United States,America/Los_Angeles,39.5387,-119.8225
+209,RUW,Fargo International Airport,Fargo,United States,America/Chicago,46.9346,-97.2297
+210,FDT,Saint Louis Metropolitan Airport,Saint Louis,United States,America/Chicago,38.6531,-90.2435
+211,FMI,Denver Metropolitan Airport,Denver,United States,America/Denver,39.7388,-104.4083
+212,QEQ,White Plains Regional Airport,White Plains,United States,America/New_York,41.119,-73.733
+213,XFL,North Hollywood Municipal Airport,North Hollywood,United States,America/Los_Angeles,34.1872,-118.3865
+214,YXK,Dallas Metropolitan Airport,Dallas,United States,America/Chicago,32.7673,-96.7776
+215,JHH,Lexington International Airport,Lexington,United States,America/New_York,38.0283,-84.4715
+216,JML,West Palm Beach Metropolitan Airport,West Palm Beach,United States,America/New_York,26.6644,-80.1741
+217,ITL,Henderson Regional Airport,Henderson,United States,America/Los_Angeles,36.0119,-115.0433
+218,VKY,Washington Municipal Airport,Washington,United States,America/New_York,38.8933,-77.0146
+219,FVC,Detroit Metropolitan Airport,Detroit,United States,America/Detroit,42.3809,-83.0409
+220,XCC,Charlotte Regional Airport,Charlotte,United States,America/New_York,35.26,-80.8042
+221,UJY,Shawnee Mission Regional Airport,Shawnee Mission,United States,America/Chicago,38.9613,-94.8222
+222,BQY,Houston Regional Airport,Houston,United States,America/Chicago,29.7971,-95.4958
+223,YAS,Knoxville International Airport,Knoxville,United States,America/New_York,35.9901,-83.9622
+224,CRP,Ann Arbor Municipal Airport,Ann Arbor,United States,America/Detroit,42.2535,-83.8366
+225,RRB,Akron Regional Airport,Akron,United States,America/New_York,41.0655,-81.5203
+226,SUE,Shawnee Mission Metropolitan Airport,Shawnee Mission,United States,America/Chicago,38.949,-94.7405
+227,ALY,Midland International Airport,Midland,United States,America/Chicago,31.8693,-102.0317
+228,ETB,Oakland Regional Airport,Oakland,United States,America/Los_Angeles,37.6802,-121.9215
+229,MCC,Paterson Municipal Airport,Paterson,United States,America/New_York,40.9166,-74.174
+230,HFH,San Jose Regional Airport,San Jose,United States,America/Los_Angeles,37.3866,-121.897
+231,ZCV,Miami International Airport,Miami,United States,America/New_York,25.5584,-80.4582
+232,YMD,Springfield Municipal Airport,Springfield,United States,America/New_York,42.0999,-72.5783
+233,GYA,Columbia Metropolitan Airport,Columbia,United States,America/New_York,34.006,-80.9708
+234,TEI,Atlanta International Airport,Atlanta,United States,America/New_York,33.8444,-84.474
+235,BNW,Saint Louis Metropolitan Airport,Saint Louis,United States,America/Chicago,38.6531,-90.2435
+236,TKV,Chicago Municipal Airport,Chicago,United States,America/Chicago,41.9229,-87.6483
+237,JKD,Augusta Metropolitan Airport,Augusta,United States,America/New_York,33.386,-82.091
+238,QRB,Chicago International Airport,Chicago,United States,America/Chicago,41.7454,-87.7135
+239,AKE,Kansas City Municipal Airport,Kansas City,United States,America/Chicago,39.2829,-94.409
+240,ECM,Rochester Metropolitan Airport,Rochester,United States,America/New_York,43.1558,-77.6142
+241,VBD,New York City Regional Airport,New York City,United States,America/New_York,40.7918,-73.9448
+242,LRB,San Antonio Municipal Airport,San Antonio,United States,America/Chicago,29.5054,-98.6688
+243,JJG,New York City International Airport,New York City,United States,America/New_York,40.754,-73.9808
+244,RIC,Prescott Municipal Airport,Prescott,United States,America/Phoenix,34.8185,-112.9584
+245,RUO,Dallas Regional Airport,Dallas,United States,America/Chicago,32.7673,-96.7776
+246,CDE,New York City International Airport,New York City,United States,America/New_York,40.7611,-73.968
+247,TTS,Bridgeport International Airport,Bridgeport,United States,America/New_York,41.3089,-73.3637
+248,WXF,Seattle International Airport,Seattle,United States,America/Los_Angeles,47.7377,-122.3431
+249,VVR,Portland International Airport,Portland,United States,America/Los_Angeles,45.5806,-122.3748
+250,XFR,Augusta Regional Airport,Augusta,United States,America/New_York,33.413,-82.1337
+251,TLW,Erie Municipal Airport,Erie,United States,America/New_York,42.1109,-80.1534
+252,ORL,Green Bay International Airport,Green Bay,United States,America/Chicago,44.5463,-88.1021
+253,GXK,Richmond Municipal Airport,Richmond,United States,America/New_York,37.4011,-77.4615
+254,NWN,Decatur International Airport,Decatur,United States,America/Chicago,39.854,-88.9815
+255,UTJ,Portland Metropolitan Airport,Portland,United States,America/New_York,43.6783,-70.1987
+256,DVS,Sacramento Metropolitan Airport,Sacramento,United States,America/Los_Angeles,38.6026,-121.4475
+257,OMD,Corona Regional Airport,Corona,United States,America/Los_Angeles,33.7529,-116.0556
+258,QSA,Detroit Metropolitan Airport,Detroit,United States,America/Detroit,42.2399,-83.1508
+259,YZN,Carol Stream Metropolitan Airport,Carol Stream,United States,America/Chicago,41.9166,-88.1208
+260,FIF,Concord International Airport,Concord,United States,America/Los_Angeles,37.7772,-121.9554
+261,TMC,El Paso Municipal Airport,El Paso,United States,America/Denver,31.9386,-106.4073
+262,HYZ,Wilkes Barre Regional Airport,Wilkes Barre,United States,America/New_York,41.2722,-75.8801
+263,ELS,Houston Metropolitan Airport,Houston,United States,America/Chicago,29.834,-95.4342
+264,HCE,Tampa Metropolitan Airport,Tampa,United States,America/New_York,27.872,-82.4388
+265,TIW,Toledo Metropolitan Airport,Toledo,United States,America/New_York,41.6782,-83.4972
+266,IXD,Tallahassee International Airport,Tallahassee,United States,America/New_York,30.4494,-84.291
+267,TDG,Chicago International Airport,Chicago,United States,America/Chicago,41.8119,-87.6873
+268,BZT,El Paso Regional Airport,El Paso,United States,America/Denver,31.6948,-106.3
+269,DHZ,Columbus Regional Airport,Columbus,United States,America/New_York,40.0495,-83.0669
+270,IBT,Minneapolis Regional Airport,Minneapolis,United States,America/Chicago,44.9054,-93.2361
+271,THN,Boston Municipal Airport,Boston,United States,America/New_York,42.3389,-70.9196
+272,LJO,San Francisco Municipal Airport,San Francisco,United States,America/Los_Angeles,37.7848,-122.7278
+273,WTH,Louisville Metropolitan Airport,Louisville,United States,America/Kentucky/Louisville,38.2149,-85.6245
+274,KCR,San Antonio Municipal Airport,San Antonio,United States,America/Chicago,29.5407,-98.5521
+275,JII,Huntington International Airport,Huntington,United States,America/New_York,38.4134,-82.2774
+276,MKD,Detroit Metropolitan Airport,Detroit,United States,America/Detroit,42.2719,-83.1545
+277,FJT,Littleton International Airport,Littleton,United States,America/Denver,39.5437,-104.9691
+278,CMK,Memphis International Airport,Memphis,United States,America/Chicago,35.2017,-89.9715
+279,XGX,El Paso International Airport,El Paso,United States,America/Denver,31.6948,-106.3
+280,QOF,Richmond Regional Airport,Richmond,United States,America/New_York,37.5498,-77.4588
+281,FUM,Atlanta Regional Airport,Atlanta,United States,America/New_York,33.8444,-84.474
+282,PYA,Memphis Metropolitan Airport,Memphis,United States,America/Chicago,35.2017,-89.9715
+283,BDZ,Cleveland Metropolitan Airport,Cleveland,United States,America/New_York,41.4335,-81.6323
+284,LNP,Naples Metropolitan Airport,Naples,United States,America/New_York,26.045,-81.6669
+285,ZDA,Wichita Falls International Airport,Wichita Falls,United States,America/Chicago,33.9995,-98.3938
+286,ESM,Philadelphia Regional Airport,Philadelphia,United States,America/New_York,40.0018,-75.1179
+287,JGI,El Paso Municipal Airport,El Paso,United States,America/Denver,31.6948,-106.3
+288,ZXW,Charleston Metropolitan Airport,Charleston,United States,America/New_York,38.2968,-81.5547
+289,HBH,Gainesville International Airport,Gainesville,United States,America/New_York,29.6785,-82.3679
+290,ZZZ,Arlington Metropolitan Airport,Arlington,United States,America/Chicago,32.7582,-97.1003
+291,ZMW,Champaign Municipal Airport,Champaign,United States,America/Chicago,40.1399,-88.1961
+292,HEA,Atlanta Regional Airport,Atlanta,United States,America/New_York,33.8932,-84.2539
+293,JUI,Fairfax Regional Airport,Fairfax,United States,America/New_York,38.7351,-77.0796
+294,VOK,Boise Municipal Airport,Boise,United States,America/Boise,43.5851,-116.2191
+295,PHY,Little Rock International Airport,Little Rock,United States,America/Chicago,34.7519,-92.3925
+296,TZZ,Washington Metropolitan Airport,Washington,United States,America/New_York,38.8932,-77.049
+297,BBH,Nashville Municipal Airport,Nashville,United States,America/Chicago,36.1866,-86.7852
+298,LCK,Long Beach International Airport,Long Beach,United States,America/Los_Angeles,33.8635,-118.1801
+299,ACH,Savannah Municipal Airport,Savannah,United States,America/New_York,32.0175,-80.997
+300,KAT,Fort Wayne Regional Airport,Fort Wayne,United States,America/Indiana/Indianapolis,41.0938,-85.0707
+301,RIZ,Charleston Municipal Airport,Charleston,United States,America/New_York,38.2968,-81.5547
+302,XPC,San Antonio Regional Airport,San Antonio,United States,America/Chicago,29.4375,-98.4616
+303,FTY,Jackson International Airport,Jackson,United States,America/Chicago,32.3113,-90.3972
+304,CGU,Melbourne Metropolitan Airport,Melbourne,United States,America/New_York,28.3067,-80.6862
+305,SBY,Lubbock Metropolitan Airport,Lubbock,United States,America/Chicago,33.5693,-101.8904
+306,VGV,Anaheim International Airport,Anaheim,United States,America/Los_Angeles,33.8359,-117.9086
+307,OQK,Albany Municipal Airport,Albany,United States,America/New_York,42.6149,-73.9708
+308,MAQ,Madison Regional Airport,Madison,United States,America/Chicago,43.0696,-89.4239
+309,REZ,Boulder Metropolitan Airport,Boulder,United States,America/Denver,40.0878,-105.3735
+310,DRY,Anchorage Metropolitan Airport,Anchorage,United States,America/Anchorage,61.1901,-149.9361
+311,AXO,Miami International Airport,Miami,United States,America/New_York,25.8507,-80.2366
+312,XSJ,Lexington International Airport,Lexington,United States,America/New_York,38.0283,-84.4715
+313,MCQ,Philadelphia International Airport,Philadelphia,United States,America/New_York,40.0018,-75.1179
+314,MQC,Saginaw Regional Airport,Saginaw,United States,America/Detroit,43.3869,-84.0926
+315,PVD,Los Angeles International Airport,Los Angeles,United States,America/Los_Angeles,33.7866,-118.2987
+316,NHW,Washington Municipal Airport,Washington,United States,America/New_York,38.8941,-77.0251
+317,QYZ,Van Nuys Municipal Airport,Van Nuys,United States,America/Los_Angeles,33.7866,-118.2987
+318,SFJ,Winston Salem International Airport,Winston Salem,United States,America/New_York,36.144,-80.2376
+319,OCG,Panama City International Airport,Panama City,United States,America/Chicago,30.1949,-85.6727
+320,OSM,Toledo Regional Airport,Toledo,United States,America/New_York,41.6767,-83.5573
+321,NNF,Long Beach Municipal Airport,Long Beach,United States,America/Los_Angeles,33.7866,-118.2987
+322,KAC,Monticello International Airport,Monticello,United States,America/Chicago,45.2009,-93.8881
+323,BEN,Louisville Metropolitan Airport,Louisville,United States,America/Kentucky/Louisville,38.189,-85.6768
+324,YDP,Phoenix International Airport,Phoenix,United States,America/Phoenix,33.2765,-112.1872
+325,FNB,Miami Metropolitan Airport,Miami,United States,America/New_York,25.6615,-80.441
+326,YUO,San Bernardino Metropolitan Airport,San Bernardino,United States,America/Los_Angeles,34.84,-115.9671
+327,QXI,San Antonio International Airport,San Antonio,United States,America/Chicago,29.4375,-98.4616
+328,HJF,Washington Metropolitan Airport,Washington,United States,America/New_York,38.891,-77.0211
+329,SLH,Tulsa International Airport,Tulsa,United States,America/Chicago,36.1398,-96.0297
+330,GZK,Loretto International Airport,Loretto,United States,America/Chicago,45.0159,-93.4719
+331,CRK,New York City International Airport,New York City,United States,America/New_York,40.7808,-73.9772
+332,YSH,Seminole Municipal Airport,Seminole,United States,America/New_York,27.8444,-82.7963
+333,ZOF,El Paso Regional Airport,El Paso,United States,America/Denver,31.6631,-106.1401
+334,NDG,Kansas City Metropolitan Airport,Kansas City,United States,America/Chicago,39.035,-94.3567
+335,EVG,Atlanta Regional Airport,Atlanta,United States,America/New_York,33.8444,-84.474
+336,RHA,Birmingham Municipal Airport,Birmingham,United States,America/Chicago,33.5225,-86.8094
+337,CNK,Charleston Regional Airport,Charleston,United States,America/New_York,38.3358,-81.6123
+338,SIL,Arvada Municipal Airport,Arvada,United States,America/Denver,39.8422,-105.1097
+339,AXB,Tyler Metropolitan Airport,Tyler,United States,America/Chicago,32.3766,-95.1252
+340,AYE,New York City Municipal Airport,New York City,United States,America/New_York,40.6964,-74.0253
+341,YXC,Kansas City Municipal Airport,Kansas City,United States,America/Chicago,39.0663,-94.5674
+342,EHL,Washington Regional Airport,Washington,United States,America/New_York,38.9007,-77.0431
+343,JWN,Phoenix Metropolitan Airport,Phoenix,United States,America/Phoenix,33.4724,-112.1832
+344,LAR,Evansville International Airport,Evansville,United States,America/Chicago,37.9971,-87.575
+345,URQ,Baton Rouge Metropolitan Airport,Baton Rouge,United States,America/Chicago,30.486,-91.1481
+346,DUS,Helena Metropolitan Airport,Helena,United States,America/Denver,46.5901,-112.0402
+347,OOT,Fort Lauderdale Metropolitan Airport,Fort Lauderdale,United States,America/New_York,26.1219,-80.1436
+348,HNP,West Palm Beach International Airport,West Palm Beach,United States,America/New_York,26.6459,-80.4303
+349,KKN,Asheville Regional Airport,Asheville,United States,America/New_York,35.6004,-82.4918
+350,MTV,New York City Municipal Airport,New York City,United States,America/New_York,40.7543,-73.9798
+351,HEG,Orlando Municipal Airport,Orlando,United States,America/New_York,28.5663,-81.2608
+352,CYM,Pensacola Municipal Airport,Pensacola,United States,America/Chicago,30.4756,-87.3179
+353,ZYJ,Austin Regional Airport,Austin,United States,America/Chicago,30.352,-97.7151
+354,HKC,Tacoma Municipal Airport,Tacoma,United States,America/Los_Angeles,47.2325,-122.3594
+355,IUI,Port Charlotte Regional Airport,Port Charlotte,United States,America/New_York,27.0228,-82.1108
+356,KEX,Peoria Metropolitan Airport,Peoria,United States,America/Chicago,40.6775,-89.6263
+357,VOC,Charlotte International Airport,Charlotte,United States,America/New_York,35.26,-80.8042
+358,WCD,Lawrenceville Municipal Airport,Lawrenceville,United States,America/New_York,33.9464,-83.9912
+359,FXA,Pittsburgh International Airport,Pittsburgh,United States,America/New_York,40.4344,-80.0248
+360,DCQ,Valdosta International Airport,Valdosta,United States,America/New_York,30.946,-83.2474
+361,JVC,San Diego International Airport,San Diego,United States,America/Los_Angeles,33.0169,-116.846
+362,DDR,Harrisburg Regional Airport,Harrisburg,United States,America/New_York,40.3086,-76.8464
+363,PTE,Canton Metropolitan Airport,Canton,United States,America/New_York,40.7911,-81.4169
+364,ESE,Montgomery Regional Airport,Montgomery,United States,America/Chicago,32.2334,-86.2085
+365,RKQ,Corpus Christi Regional Airport,Corpus Christi,United States,America/Chicago,27.777,-97.4632
+366,KHU,Virginia Beach International Airport,Virginia Beach,United States,America/New_York,36.7957,-76.0126
+367,LDG,Shreveport Metropolitan Airport,Shreveport,United States,America/Chicago,32.4589,-93.7143
+368,TQV,Las Vegas Metropolitan Airport,Las Vegas,United States,America/Los_Angeles,36.1693,-115.2828
+369,GRA,Hartford International Airport,Hartford,United States,America/New_York,41.7665,-72.6933
+370,MRU,Washington International Airport,Washington,United States,America/New_York,38.8952,-77.0365
+371,XTN,Saint Petersburg Municipal Airport,Saint Petersburg,United States,America/New_York,27.7898,-82.7243
+372,LGK,South Bend International Airport,South Bend,United States,America/Indiana/Indianapolis,41.5968,-86.293
+373,DLJ,Riverside Metropolitan Airport,Riverside,United States,America/Los_Angeles,33.7529,-116.0556
+374,HPV,Henderson Metropolitan Airport,Henderson,United States,America/Los_Angeles,36.0384,-115.0857
+375,BWE,Reading Metropolitan Airport,Reading,United States,America/New_York,40.3886,-75.9328
+376,MVT,Crawfordsville International Airport,Crawfordsville,United States,America/Indiana/Indianapolis,40.04,-86.8936
+377,NQY,Newton Metropolitan Airport,Newton,United States,America/New_York,42.3528,-71.1875
+378,LGC,Philadelphia Regional Airport,Philadelphia,United States,America/New_York,39.9597,-75.2024
+379,MEF,Peoria Metropolitan Airport,Peoria,United States,America/Chicago,40.7442,-89.7184
+380,PUR,Edmond Metropolitan Airport,Edmond,United States,America/Chicago,35.6665,-97.4798
+381,BCL,Buffalo Regional Airport,Buffalo,United States,America/New_York,42.8441,-78.8182
+382,UVE,Kalamazoo Regional Airport,Kalamazoo,United States,America/Detroit,42.2922,-85.633
+383,AUD,Topeka International Airport,Topeka,United States,America/Chicago,39.1271,-95.6384
+384,BII,Springfield Metropolitan Airport,Springfield,United States,America/New_York,42.1223,-72.4876
+385,KRE,Birmingham Regional Airport,Birmingham,United States,America/Chicago,33.5446,-86.9292
+386,DPY,Tucson Municipal Airport,Tucson,United States,America/Phoenix,32.0848,-110.7122
+387,GKK,Omaha Municipal Airport,Omaha,United States,America/Chicago,41.249,-96.0274
+388,WLZ,Los Angeles International Airport,Los Angeles,United States,America/Los_Angeles,34.0515,-118.2559
+389,FQZ,New York City Regional Airport,New York City,United States,America/New_York,40.7628,-73.9785
+390,ONL,Minneapolis Regional Airport,Minneapolis,United States,America/Chicago,44.9378,-93.2545
+391,GCW,Denver International Airport,Denver,United States,America/Denver,39.7074,-104.9686
+392,WPR,Orange Regional Airport,Orange,United States,America/Los_Angeles,33.7915,-117.714
+393,ZYS,Phoenix Municipal Airport,Phoenix,United States,America/Phoenix,33.2765,-112.1872
+394,DAU,Miami Regional Airport,Miami,United States,America/New_York,25.5584,-80.4582
+395,NRK,Orange Metropolitan Airport,Orange,United States,America/Los_Angeles,33.7867,-117.8742
+396,IQO,Lancaster Municipal Airport,Lancaster,United States,America/New_York,40.0185,-76.2976
+397,DMY,Grand Rapids Regional Airport,Grand Rapids,United States,America/Detroit,43.0314,-85.5503
+398,SHK,Tampa International Airport,Tampa,United States,America/New_York,28.0726,-82.559
+399,QML,Idaho Falls Regional Airport,Idaho Falls,United States,America/Boise,43.3233,-111.7822
+400,VJX,Atlanta International Airport,Atlanta,United States,America/New_York,33.8444,-84.474
+401,JTL,Whittier International Airport,Whittier,United States,America/Los_Angeles,33.9413,-118.0356
+402,UDS,Boston Municipal Airport,Boston,United States,America/New_York,42.36,-71.0545
+403,RNA,Richmond Regional Airport,Richmond,United States,America/New_York,37.5242,-77.4932
+404,CVF,Racine International Airport,Racine,United States,America/Chicago,42.7161,-87.8233
+405,KIH,Newport News Metropolitan Airport,Newport News,United States,America/New_York,37.0156,-76.4332
+406,DZC,Ridgely Metropolitan Airport,Ridgely,United States,America/New_York,38.8893,-75.8612
+407,QHM,Washington Regional Airport,Washington,United States,America/New_York,38.8933,-77.0146
+408,GHX,Des Moines International Airport,Des Moines,United States,America/Chicago,41.6255,-93.6736
+409,DCT,Brooklyn Metropolitan Airport,Brooklyn,United States,America/New_York,40.6924,-73.9666
+410,ZFI,Orange Municipal Airport,Orange,United States,America/Los_Angeles,33.811,-117.8493
+411,TIE,Fort Lauderdale Municipal Airport,Fort Lauderdale,United States,America/New_York,26.1497,-80.1229
+412,ZWC,New Orleans Regional Airport,New Orleans,United States,America/Chicago,30.0071,-90.1094
+413,BTK,Springfield Municipal Airport,Springfield,United States,America/New_York,42.1707,-72.6048
+414,MTP,Saint Petersburg Municipal Airport,Saint Petersburg,United States,America/New_York,27.8918,-82.7248
+415,BBJ,South Bend Municipal Airport,South Bend,United States,America/Indiana/Indianapolis,41.5968,-86.293
+416,AWC,Lancaster Municipal Airport,Lancaster,United States,America/New_York,40.0418,-76.3012
+417,JQT,Oklahoma City Metropolitan Airport,Oklahoma City,United States,America/Chicago,35.5514,-97.4075
+418,CRR,Los Angeles International Airport,Los Angeles,United States,America/Los_Angeles,34.1073,-118.2266
+419,KUM,Lexington Metropolitan Airport,Lexington,United States,America/New_York,37.9651,-84.4708
+420,EOA,Columbus Municipal Airport,Columbus,United States,America/New_York,32.491,-84.8741
+421,DLL,Omaha Metropolitan Airport,Omaha,United States,America/Chicago,41.2435,-95.9629
+422,HBV,Mansfield Metropolitan Airport,Mansfield,United States,America/New_York,40.7779,-82.4613
+423,SYO,Fort Wayne Municipal Airport,Fort Wayne,United States,America/Indiana/Indianapolis,41.0938,-85.0707
+424,RGK,Huntsville Metropolitan Airport,Huntsville,United States,America/Chicago,34.734,-86.5229
+425,ZKF,Pasadena Regional Airport,Pasadena,United States,America/Los_Angeles,33.7866,-118.2987
+426,QTZ,Bronx Regional Airport,Bronx,United States,America/New_York,40.8469,-73.7874
+427,WJM,Delray Beach Metropolitan Airport,Delray Beach,United States,America/New_York,26.6459,-80.4303
+428,JZU,Jamaica Municipal Airport,Jamaica,United States,America/New_York,40.6914,-73.8061
+429,OSO,Springfield International Airport,Springfield,United States,America/Chicago,37.2581,-93.3437
+430,FKS,Decatur Metropolitan Airport,Decatur,United States,America/New_York,33.7749,-84.3046
+431,RAW,Jacksonville Regional Airport,Jacksonville,United States,America/New_York,30.2231,-81.7556
+432,DME,Bethesda Municipal Airport,Bethesda,United States,America/New_York,39.0024,-77.1034
+433,OSE,Boca Raton Regional Airport,Boca Raton,United States,America/New_York,26.3462,-80.0844
+434,ZZD,Philadelphia Metropolitan Airport,Philadelphia,United States,America/New_York,40.0903,-75.041
+435,IMB,Pittsburgh Municipal Airport,Pittsburgh,United States,America/New_York,40.4344,-80.0248
+436,UUM,Oakland Regional Airport,Oakland,United States,America/Los_Angeles,37.8471,-122.2223
+437,JAJ,Fresno International Airport,Fresno,United States,America/Los_Angeles,36.7464,-119.6397
+438,JIR,Muskegon Regional Airport,Muskegon,United States,America/Detroit,43.1791,-86.1989
+439,UGT,Bonita Springs Regional Airport,Bonita Springs,United States,America/New_York,26.3771,-81.7334
+440,ZMS,Houston International Airport,Houston,United States,America/Chicago,29.834,-95.4342
+441,HWW,Milwaukee Municipal Airport,Milwaukee,United States,America/Chicago,43.0746,-88.0604
+442,TBY,Washington Metropolitan Airport,Washington,United States,America/New_York,38.945,-77.0364
+443,WTJ,Buffalo Metropolitan Airport,Buffalo,United States,America/New_York,42.7684,-78.8871
+444,YHR,Evansville Metropolitan Airport,Evansville,United States,America/Chicago,37.9971,-87.575
+445,FCO,Monroe International Airport,Monroe,United States,America/Chicago,32.4908,-92.1594
+446,ANG,Amarillo Municipal Airport,Amarillo,United States,America/Chicago,35.216,-102.0714
+447,FAE,Albany Metropolitan Airport,Albany,United States,America/New_York,42.6149,-73.9708
+448,YDT,Fort Worth Metropolitan Airport,Fort Worth,United States,America/Chicago,32.6796,-97.3336
+449,YQA,Woburn Municipal Airport,Woburn,United States,America/New_York,42.4464,-71.4594
+450,VXV,Baton Rouge Regional Airport,Baton Rouge,United States,America/Chicago,30.3633,-91.0919
+451,JWG,Fort Lauderdale Municipal Airport,Fort Lauderdale,United States,America/New_York,26.1443,-80.2069
+452,YUP,Raleigh Regional Airport,Raleigh,United States,America/New_York,35.7977,-78.6253
+453,QCC,Saint Louis Municipal Airport,Saint Louis,United States,America/Chicago,38.7072,-90.3055
+454,NNS,Pasadena Municipal Airport,Pasadena,United States,America/Los_Angeles,33.7866,-118.2987
+455,IME,Washington Metropolitan Airport,Washington,United States,America/New_York,38.8933,-77.0146
+456,IUK,Fort Worth Regional Airport,Fort Worth,United States,America/Chicago,32.6469,-97.3325
+457,WQC,Glendale Metropolitan Airport,Glendale,United States,America/Los_Angeles,34.1378,-118.2424
+458,AWF,Jamaica Metropolitan Airport,Jamaica,United States,America/New_York,40.6914,-73.8061
+459,GJL,Suffolk Regional Airport,Suffolk,United States,America/New_York,36.8926,-76.5142
+460,JUD,Pasadena Metropolitan Airport,Pasadena,United States,America/Los_Angeles,33.7866,-118.2987
+461,JLF,Washington Metropolitan Airport,Washington,United States,America/New_York,38.8933,-77.0146
+462,JOT,Shawnee Mission Regional Airport,Shawnee Mission,United States,America/Chicago,38.8999,-94.832
+463,EHZ,El Paso Municipal Airport,El Paso,United States,America/Denver,31.6948,-106.3
+464,BOS,Athens International Airport,Athens,United States,America/New_York,33.9443,-83.3891
+465,TRG,Arlington Metropolitan Airport,Arlington,United States,America/New_York,38.8808,-77.113
+466,VMR,Kingsport Regional Airport,Kingsport,United States,America/New_York,36.5799,-82.5733
+467,PZV,Toledo International Airport,Toledo,United States,America/New_York,41.6492,-83.6706
+468,ARW,Laurel Municipal Airport,Laurel,United States,America/New_York,38.8336,-76.8777
+469,HBN,Huntsville International Airport,Huntsville,United States,America/Chicago,30.7813,-95.5953
+470,KNJ,Cincinnati Municipal Airport,Cincinnati,United States,America/New_York,39.1848,-84.3448
+471,SGQ,Buffalo International Airport,Buffalo,United States,America/New_York,42.7684,-78.8871
+472,XJA,Saint Paul International Airport,Saint Paul,United States,America/Chicago,44.9806,-93.1771
+473,RJK,Berkeley Municipal Airport,Berkeley,United States,America/Los_Angeles,37.8571,-122.25
+474,WJN,Jacksonville Regional Airport,Jacksonville,United States,America/New_York,30.287,-81.3893
+475,QUY,Lexington International Airport,Lexington,United States,America/New_York,38.0612,-84.4583
+476,LUW,Garland Regional Airport,Garland,United States,America/Chicago,32.9522,-96.6654
+477,OPE,San Antonio Regional Airport,San Antonio,United States,America/Chicago,29.4413,-98.4793
+478,RYR,Gatesville International Airport,Gatesville,United States,America/Chicago,31.3902,-97.7993
+479,EOZ,Sacramento Municipal Airport,Sacramento,United States,America/Los_Angeles,38.3774,-121.4444
+480,IPP,Anchorage Metropolitan Airport,Anchorage,United States,America/Anchorage,61.1535,-149.8289
+481,TUY,Oakland Municipal Airport,Oakland,United States,America/Los_Angeles,37.7641,-122.1633
+482,ZDL,Knoxville Metropolitan Airport,Knoxville,United States,America/New_York,35.9244,-84.0015
+483,QRW,Akron International Airport,Akron,United States,America/New_York,41.1075,-81.5006
+484,GWE,Des Moines Municipal Airport,Des Moines,United States,America/Chicago,41.5444,-93.6192
+485,VIM,Springfield Regional Airport,Springfield,United States,America/Chicago,39.7495,-89.606
+486,DKO,Savannah Regional Airport,Savannah,United States,America/New_York,31.9714,-81.0716
+487,VSZ,Anderson International Airport,Anderson,United States,America/New_York,34.5271,-82.7087
+488,YIF,Washington Regional Airport,Washington,United States,America/New_York,38.8933,-77.0146
+489,XVI,Denver Metropolitan Airport,Denver,United States,America/Denver,39.734,-105.0259
+490,AVN,Fort Collins Regional Airport,Fort Collins,United States,America/Denver,40.5384,-105.0547
+491,FEC,Miami Municipal Airport,Miami,United States,America/New_York,25.7274,-80.4497
+492,RFU,Columbus Regional Airport,Columbus,United States,America/New_York,39.969,-83.0114
+493,PLI,Bronx Regional Airport,Bronx,United States,America/New_York,40.8085,-73.9198
+494,NMW,Paterson Metropolitan Airport,Paterson,United States,America/New_York,41.0114,-74.3048
+495,GSN,Aurora International Airport,Aurora,United States,America/Denver,39.6255,-104.7874
+496,IEO,Laredo Metropolitan Airport,Laredo,United States,America/Matamoros,27.3637,-99.4819
+497,MDF,Des Moines Regional Airport,Des Moines,United States,America/Chicago,41.6727,-93.5722
+498,BSK,Santa Barbara Municipal Airport,Santa Barbara,United States,America/Los_Angeles,34.4453,-119.8025
+499,MBZ,Houston International Airport,Houston,United States,America/Chicago,29.834,-95.4342
+500,TOB,Whittier Municipal Airport,Whittier,United States,America/Los_Angeles,33.7866,-118.2987
